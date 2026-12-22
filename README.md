@@ -190,7 +190,7 @@ Topics I plan to learn and implement next:
 
 ## Author
 
-** Nimra Farooq **
+**Nimra Farooq**
 Student, Digital Image Processing (CS406)
 
 
